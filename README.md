@@ -113,7 +113,6 @@ Read the complete project explanation, methodology, findings, recommendations an
 
 - `Marketing_Campaign_Performance_Analysis.xlsx` – Excel analysis workbook.
 - `images/` – Dashboard and analysis screenshots.
-- PowerPoint presentation – Final project presentation (if uploaded).
 
 ## 12. Acknowledgements
 
