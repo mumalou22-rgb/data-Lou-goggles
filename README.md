@@ -1,179 +1,132 @@
-# data-Lou-goggles
-Marketing Campaign Performance Analysis using Excel and Power Query. Analysed 200,000 records, developed KPIs, PivotTables, PivotCharts and an interactive dashboard to evaluate ROI, conversion rates, acquisition costs, customer engagement and campaign performance. Presented alongside The Data Ambassador
-MARKETING CAMPAIGN PERFORMANCE
-DASHBOARD ANALYSIS
+# Marketing Campaign Performance Analysis
 
-Evaluating Campaign Effectiveness, Customer Engagement and Return on Investment
+### Evaluating Campaign Effectiveness, Customer Engagement and Return on Investment
 
-Individual Final Dashboard Analysis
-Prepared by: Marie Louise Mujawayezu
-Programme: Data Analytics – Datafrik
-Analysis platform: Microsoft Excel
+**Author:** Marie Louise Mujawayezu  
+**Programme:** Data Analytics – Datafrik  
+**Year:** 2026  
+**Project Type:** Individual Final Dashboard Analysis
 
-1. Project Overview
+## 1. Project Overview
 
-This individual project analyses a Marketing Campaign Performance dataset containing 200,000 campaign records. The objective is to examine campaign effectiveness using indicators such as acquisition cost, impressions, conversion rate, return on investment (ROI) and click-through rate (CTR). The analysis is presented through an Excel workbook containing the source dataset, analytical PivotTables, a KPI summary and an interactive dashboard.
+This project analyses 200,000 marketing campaign records using Microsoft Excel and Power Query to evaluate campaign effectiveness, customer engagement, acquisition costs and return on investment.
 
-2. Project Objectives
+The analysis resulted in an interactive Excel dashboard featuring KPI cards, seven PivotCharts and four slicers.
 
-Assess campaign performance across companies, campaign types, marketing channels and customer segments.
+The analysis and dashboard represent my individual final project. Individual presentations were brought together under Group 5 – The Data Ambassadors (TDA) for the final capstone defence.
 
-Compare ROI, conversion rate, customer engagement and acquisition cost.
+## 2. Tools and Technologies
 
-Examine campaign reach through clicks, impressions and CTR.
+- Microsoft Excel
+- Power Query Editor
+- Excel Formulas
+- PivotTables and PivotCharts
+- GETPIVOTDATA
+- Interactive Slicers
 
-Review monthly performance patterns.
+## 3. Dataset Description
 
-Present key indicators and comparisons in a dashboard.
+- **Total records:** 200,000
+- **Original fields:** 16
+- **Working-table columns:** 19
+- **Additional fields:** Target Audience Gender, Target Audience Age-group and CTR.
 
-3. Dataset
+## 4. Data Analytics Workflow
 
-Records: 200,000.
+1. Dataset exploration and quality assessment.
+2. Data cleaning and transformation using Power Query.
+3. Creation of calculated fields and CTR.
+4. Development of seven PivotTables.
+5. Creation of seven PivotCharts.
+6. KPI calculation and summary.
+7. Interactive dashboard development.
+8. Dashboard testing, validation and interpretation.
 
-Original fields: 16.
+## 5. Key Performance Indicators
 
-Working-table columns: 19, including audience gender, audience age-group and calculated CTR.
+| KPI | Overall Result |
+|---|---:|
+| Total campaigns | 200,000 |
+| Total acquisition cost | $2,500,878,608 |
+| Total impressions | 1,101,460,304 |
+| Total clicks | 109,954,406 |
+| Average conversion rate | 8.01% |
+| Average ROI | 5.00 |
+| Overall CTR | 9.98% |
 
-Source: Marketing Campaign Performance Dataset (Kaggle), as identified in the project materials.
+**CTR Formula:**
 
-4. Tools and Techniques
+`=IFERROR(Clicks / Impressions, 0)`
 
-Microsoft Excel
+## 6. Dashboard Features
 
-Power Query for data inspection and preparation
+The interactive dashboard includes four slicers:
 
-PivotTables and PivotCharts
+- Company
+- Campaign Type
+- Channel Used
+- Customer Segment
 
-Excel formulas and KPI calculations
+The dashboard provides:
 
-Interactive dashboard slicers
+- Full view of all 200,000 campaign records.
+- Filtered views based on selected criteria.
+- Dynamic KPI cards and charts.
+- Interactive exploration of campaign performance.
 
-5. Analytical Workflow
+## 7. Key Findings
 
-Inspected the dataset, field names, data types and column quality.
+- Facebook recorded the highest average ROI (5.02).
+- Influencer campaigns recorded the highest average conversion rate (8.03%).
+- Foodies recorded the highest average engagement score (5.51).
+- Email recorded the highest total acquisition cost and click volume.
+- Google Ads recorded the highest impressions.
 
-Standardised text fields and checked for duplicate records.
+These findings are descriptive and do not establish causal relationships.
 
-Reviewed data types and formats for numerical and date fields.
+## 8. Recommendations
 
-Separated target-audience information into gender and age-group fields.
+- Evaluate ROI alongside conversion rates and acquisition costs.
+- Investigate Influencer campaigns further before scaling.
+- Explore audience-specific marketing strategies.
+- Monitor monthly campaign performance.
+- Use dashboard filters to investigate selected campaign categories.
 
-Calculated campaign-level CTR using =IFERROR(Clicks/Impressions,0).
+## 9. Skills Demonstrated
 
-Built seven PivotTable analyses and corresponding PivotCharts.
+- Data cleaning and transformation
+- Power Query
+- Excel formulas and KPI calculations
+- PivotTables and PivotCharts
+- Interactive dashboard development
+- Data visualisation and interpretation
+- Analytical thinking and problem-solving
+- Reporting and presentation
 
-Consolidated headline indicators in a KPI summary.
+## 10. Project Documentation
 
-Arranged charts and KPI cards in a dashboard and used slicers to explore filtered results.
+Read the complete project explanation, methodology, findings, recommendations and learning experience in my Medium article:
 
-6. Dashboard Structure
+**[Read the Full Marketing Campaign Performance Analysis on Medium](https://medium.com/@mumalou22/marketing-campaign-performance-analysis-c7710fdfbfb8)**
 
-The Excel workbook contains four worksheets:
+## 11. Project Files
 
-Worksheet
+- `Marketing_Campaign_Performance_Analysis.xlsx` – Excel analysis workbook.
+- `images/` – Dashboard and analysis screenshots.
+- PowerPoint presentation – Final project presentation (if uploaded).
 
-Purpose
+## 12. Acknowledgements
 
-1.Marketing_campaign_dataset
+I sincerely appreciate **Datafrik** for the training and practical learning opportunities.
 
-Source campaign records
+Special appreciation goes to **Adeyemi Adenuga** for the mentorship, guidance and support throughout the programme.
 
-2.PivotTables and Analysis
+- [Datafrik](https://datafrik.co/)
+- [Adeyemi Adenuga – LinkedIn](https://www.linkedin.com/in/pearladeyemi/)
 
-Analytical PivotTables
+---
 
-3.KPI_Summary
+**Author:** Marie Louise Mujawayezu  
+**Data Analytics Portfolio – 2026**
 
-Headline performance indicators
-
-4.Dashboard
-
-Dashboard visualisation
-
-The dashboard brings together KPI cards and charts, with slicers for interactive exploration by company, campaign type, marketing channel and customer segment.
-
-7. Key Performance Indicators
-
-Indicator
-
-Result
-
-Total campaigns
-
-200,000
-
-Total acquisition cost
-
-$2,500,878,608
-
-Total impressions
-
-1,101,460,304
-
-Average conversion rate
-
-8.01%
-
-Average ROI
-
-5.00
-
-Overall CTR
-
-9.98%
-
-CTR calculation note: Overall CTR is calculated as total clicks divided by total impressions. The workbook's overall CTR is approximately 9.98%. This differs from the unweighted average of individual campaign CTR values.
-
-8. Selected Findings
-
-TechCorp recorded the highest campaign count, with 40,237 records.
-
-Facebook recorded the highest average ROI, approximately 5.02.
-
-Influencer campaigns recorded the highest average conversion rate, 8.03%.
-
-Foodies recorded the highest average customer engagement score, 5.51.
-
-Email recorded the highest total acquisition cost and click volume.
-
-Google Ads recorded the highest impressions.
-
-Monthly average ROI and conversion rates varied within relatively narrow ranges.
-
-These are descriptive findings from the dataset; they do not establish that a particular channel or campaign type caused better performance.
-
-9. Recommendations
-
-Assess ROI together with conversion rate and acquisition cost before making budget decisions.
-
-Further investigate the performance of Influencer campaigns before scaling them.
-
-Explore audience-specific approaches for highly engaged customer segments.
-
-Monitor monthly results to determine whether observed differences persist.
-
-Use dashboard filters to investigate performance across companies, campaign types, channels and customer segments.
-
-10. Skills Demonstrated
-
-Data inspection, cleaning and preparation
-
-Power Query
-
-Microsoft Excel analytics
-
-PivotTables and PivotCharts
-
-KPI calculation and interpretation
-
-Marketing performance analysis
-
-Dashboard design and data visualisation
-
-Communicating analytical findings
-
-11. Project Attribution
-
-This document describes my individual final dashboard analysis and portfolio presentation. The wider capstone project was developed collaboratively by Group 5 – The Data Ambassadors (TDA). Team materials should be credited to the group, while this portfolio entry focuses on my individual analytical work and final dashboard.
-
-Turning Data into Insights, Insights into Impact. thank you At  datafrik.co  https://www.linkedin.com/in/pearladeyemi/
+*Turning Data into Insights, Insights into Impact.*
