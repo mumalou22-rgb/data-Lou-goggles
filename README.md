@@ -42,7 +42,7 @@ The analysis and dashboard represent my individual final project. Individual pre
 7. Interactive dashboard development.
 8. Dashboard testing, validation and interpretation.
 
-## 5. Key Performance Indicators
+ ## 5. Key Performance Indicators
 
 | KPI | Overall Result |
 |---|---:|
